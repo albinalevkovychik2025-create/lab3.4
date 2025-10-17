@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\T440s\\Desktop\\Student\\Project3.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8456EB93-A340-40D4-9E5C-2EC8E2B19BD6}|Project3.4.vcxproj|C:\\Users\\T440s\\Desktop\\Student\\Project3.4\\lab3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8456EB93-A340-40D4-9E5C-2EC8E2B19BD6}|Project3.4.vcxproj|solutionrelative:lab3.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab3.4.cpp",
+              "DocumentMoniker": "C:\\Users\\T440s\\Desktop\\Student\\Project3.4\\lab3.4.cpp",
+              "RelativeDocumentMoniker": "lab3.4.cpp",
+              "ToolTip": "C:\\Users\\T440s\\Desktop\\Student\\Project3.4\\lab3.4.cpp",
+              "RelativeToolTip": "lab3.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-16T15:49:06.332Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
